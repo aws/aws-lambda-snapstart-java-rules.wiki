@@ -1,4 +1,4 @@
-# SnapStart scanning tool
+# AWS Lambda SnapStart Bug Scanner
 
 Welcome to the aws-lambda-snapstart-java-rules wiki!
 
