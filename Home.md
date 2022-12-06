@@ -106,7 +106,7 @@ public class LambdaLogger implements RequestHandler<String, String> {
 }
 ```
 
-Temporal values
+## Temporal values
 
 Lambda functions may capture execution environment creation time for various purposes. In this case the time value that initializes a Lambda function’s class member will have the time when snapshot is created. 
 
