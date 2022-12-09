@@ -69,7 +69,7 @@ import java.util.UUID;
 
 public class LambdaLogger implements RequestHandler<String, String> {
 
-    private final UUID uniqueLogId;
+    private UUID uniqueLogId;
 
     public LambdaUsingRandom() {
         // This is snapshotted by SnapStart, so it's a bug
@@ -93,7 +93,7 @@ import java.util.UUID;
 
 public class LambdaLogger implements RequestHandler<String, String> {
 
-    private final UUID uniqueLogId;
+    private UUID uniqueLogId;
 
     @Override
     public String handleRequest(String event, Context context) {
